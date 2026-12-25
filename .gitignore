@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+build/
+.parcel-cache/
+coverage/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
